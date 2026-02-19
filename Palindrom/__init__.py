@@ -1,0 +1,1 @@
+from Palindrom.palindrom import is_palindrom
